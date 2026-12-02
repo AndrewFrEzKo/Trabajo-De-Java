@@ -94,7 +94,7 @@ public class Taller {
     }
 
     public void actualizarMayorSueldo() {
-        String infoEmpleado = "\n• " + nombre + " " + apellido + " (C.I: " + cedula + " | Depto: " + departamento + ")";
+        String infoEmpleado = "\n• " + nombre + " " + apellido + " (C.I: " + cedula + " / Depto: " + departamento + ")";
         if (salario > sueldoMayor) {
             sueldoMayor = salario;
             ganadoresMayorSueldo = infoEmpleado;
@@ -139,4 +139,5 @@ public class Taller {
         System.exit(0);
     }
 }
+
 
