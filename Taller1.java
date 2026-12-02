@@ -76,15 +76,15 @@ public class Taller {
 
     public void pedirCantidadTrabajadores() {
         totalTrabajadores = Integer.parseInt(
-            JOptionPane.showInputDialog(null, "Ingrese la cantidad de trabajadores (N):", "Registro de Nómina", 3)
+            JOptionPane.showInputDialog(null, "Ingrese la cantidad de trabajadores:", "Registro de Nómina", 3)
         );
     }
 
     public void leerDatosEmpleado(int contador) {
-        cedula = JOptionPane.showInputDialog(null, "Ingrese la cédula (" + contador+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
-        apellido = JOptionPane.showInputDialog(null, "Ingrese el apellido (" + contador+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
-        nombre = JOptionPane.showInputDialog(null, "Ingrese el nombre (" + contador+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
-        departamento = JOptionPane.showInputDialog(null, "Ingrese el departamento (" + contador+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
+        cedula = JOptionPane.showInputDialog(null, "Ingrese la cédula (" + contador=+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
+        apellido = JOptionPane.showInputDialog(null, "Ingrese el apellido (" + contador=+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
+        nombre = JOptionPane.showInputDialog(null, "Ingrese el nombre (" + contador=+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
+        departamento = JOptionPane.showInputDialog(null, "Ingrese el departamento (" + contador=+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
         horasSemanales = Integer.parseInt(
             JOptionPane.showInputDialog(null, "Ingrese las horas trabajadas en la semana (" + contador+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3)
         );
