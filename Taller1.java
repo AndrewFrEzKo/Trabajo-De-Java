@@ -4,14 +4,13 @@
 
 package com.mycompany.taller1;
 
-/**
- *
+/**ewdsfrwr dsgvtfdhbtfd fd
+ *tfdghbtferdgh
  * @author LexVaxx
  */
 public class Taller1 {
-
-    public static void main(String[] args) {
-        System.out.println("Hello sdWorld!");
+ferdgrefs5tgr5eer
+    public static void main(String[] args) {bg
     }
 }
 hhkkhkhttrhjtrhjtrjhtjrhjtrhjtrjhj
