@@ -1,16 +1,14 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
+package taller;
+import javax.swing.JOptionPane;
 
-package com.mycompany.taller1;
+public class taller {
+    private string cedula;
 
-/**ewdsfrwr dsgvtfdhbtfd fd
- *tfdghbtferdgh
- * @author LexVaxx
- */
-public class Taller1 {
-ferdgrefs5tgr5eer
-    public static void main(String[] args) {bg
+    private static class string {
+
+        public string() {
+        }
     }
+       
+    
 }
-hhkkhkhttrhjtrhjtrjhtjrhjtrhjtrjhj
