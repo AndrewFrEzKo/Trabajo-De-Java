@@ -1,16 +1,24 @@
 package taller;
 import javax.swing.JOptionPane;
 
-public class taller {
-    string cedula;
-    string nombre;
-    string apellido;
-    string departamento;
-    float horasT;
-    float horasTS;
-    
+public class taller {  
+    private string cedula;
+    private string nombre;
+    private string apellido;
+    private string departamento;
+    private int horasT;
+    private int horasTS;
+    private float salario, mayorSueldo = 0;
+    private string empleadosMayor = "";
 }
 
+NUESTRO TEXTO CHIWIRE
+
+
+
+
+
+    
 package propuestos;
 
 import javax.swing.JOptionPane;
