@@ -27,6 +27,7 @@ public class Taller {
     private String departamento;
     private int horasSemanales;
     private int totalTrabajadores;
+    private int contador = 0;
     private float salario;
     private float sueldoMayor = 0;
     private String ganadoresMayorSueldo = "";
@@ -80,11 +81,12 @@ public class Taller {
         );
     }
 
-    public void leerDatosEmpleado(int contador) {
-        cedula = JOptionPane.showInputDialog(null, "Ingrese la cédula (" + contador=+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
-        apellido = JOptionPane.showInputDialog(null, "Ingrese el apellido (" + contador=+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
-        nombre = JOptionPane.showInputDialog(null, "Ingrese el nombre (" + contador=+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
-        departamento = JOptionPane.showInputDialog(null, "Ingrese el departamento (" + contador=+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
+    public void leerDatosEmpleado() {
+        contador++;
+        cedula = JOptionPane.showInputDialog(null, "Ingrese la cédula (" + contador + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
+        apellido = JOptionPane.showInputDialog(null, "Ingrese el apellido (" + contador + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
+        nombre = JOptionPane.showInputDialog(null, "Ingrese el nombre (" + contador + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
+        departamento = JOptionPane.showInputDialog(null, "Ingrese el departamento (" + contador + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
         horasSemanales = Integer.parseInt(
             JOptionPane.showInputDialog(null, "Ingrese las horas trabajadas en la semana (" + contador+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3)
         );
@@ -136,7 +138,7 @@ public class Taller {
         nomina.pedirCantidadTrabajadores();
 
         for (int i = 0; i < nomina.totalTrabajadores; i++) {
-            nomina.leerDatosEmpleado(i);
+            nomina.leerDatosEmpleado();
             nomina.calcularSalario();
             nomina.actualizarMayorSueldo();
             nomina.mostrarReciboIndividual();
