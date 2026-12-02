@@ -1,25 +1,16 @@
-package taller;
+//Dios Conmigo quien contra mi?
+//Estudiantes: Juan Tovar 31549885 Andres Gonzalez 31771506 Seccion: 06S-2613-D1
+
+package com.mycompany.taller;
+
+
 import javax.swing.JOptionPane;
 
-public class taller {  
-    private string cedula;
-    private string nombre;
-    private string apellido;
-    private string departamento;
-    private int horasT;
-    private int horasTS;
-    private float salario, mayorSueldo = 0;
-    private string empleadosMayor = "";
-}
-
-NUESTRO TEXTO CHIWIRE
-
-//Segundo Ejemplo
 
 public class Taller {
     private final float pagoHora = 50.0f;
     private final int limiteHoras = 40;
-    private final float recargo = 1.5f; // 50% de recargo adicional
+    private final float recargo = 1.5f; 
 
     private String cedula;
     private String nombre;
@@ -88,7 +79,7 @@ public class Taller {
         nombre = JOptionPane.showInputDialog(null, "Ingrese el nombre (" + contador + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
         departamento = JOptionPane.showInputDialog(null, "Ingrese el departamento (" + contador + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3);
         horasSemanales = Integer.parseInt(
-            JOptionPane.showInputDialog(null, "Ingrese las horas trabajadas en la semana (" + contador+1 + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3)
+            JOptionPane.showInputDialog(null, "Ingrese las horas trabajadas en la semana (" + contador + " de " + totalTrabajadores + "):", "Datos del Trabajador", 3)
         );
     }
 
@@ -148,3 +139,4 @@ public class Taller {
         System.exit(0);
     }
 }
+
