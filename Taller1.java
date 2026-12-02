@@ -156,3 +156,73 @@ public class SalarioEmpleados {
         System.exit(0);
     }
 }
+
+
+//Segundo Ejemplo
+package com.mycompany.propuestos;
+
+import javax.swing.JOptionPane;
+
+/**
+ * Ejercicio Propuesto #2 - Nómina para "N" trabajadores y mayor sueldo
+ */
+public class Propuestos {
+    private static final float PAGO_HORA = 50.0f;
+    private static final int LIMITE_HORAS = 40;
+    private static final float RECARGO_EXTRA = 1.5f;
+
+    public static void main(String[] args) {
+        int total = Integer.parseInt(
+            JOptionPane.showInputDialog(null, "Ingrese la cantidad de trabajadores (N):", "Registro de Nómina", JOptionPane.QUESTION_MESSAGE)
+        );
+
+        float sueldoMayor = 0;
+        StringBuilder ganadores = new StringBuilder();
+
+        for (int i = 1; i <= total; i++) {
+            String etiqueta = " (" + i + " de " + total + ")";
+            String cedula = JOptionPane.showInputDialog(null, "Ingrese la cédula" + etiqueta + ":", "Datos del Trabajador", JOptionPane.QUESTION_MESSAGE);
+            String apellido = JOptionPane.showInputDialog(null, "Ingrese el apellido" + etiqueta + ":", "Datos del Trabajador", JOptionPane.QUESTION_MESSAGE);
+            String nombre = JOptionPane.showInputDialog(null, "Ingrese el nombre" + etiqueta + ":", "Datos del Trabajador", JOptionPane.QUESTION_MESSAGE);
+            String depto = JOptionPane.showInputDialog(null, "Ingrese el departamento" + etiqueta + ":", "Datos del Trabajador", JOptionPane.QUESTION_MESSAGE);
+            int horas = Integer.parseInt(
+                JOptionPane.showInputDialog(null, "Ingrese las horas trabajadas en la semana" + etiqueta + ":", "Datos del Trabajador", JOptionPane.QUESTION_MESSAGE)
+            );
+
+            float salario = calcularSalario(horas);
+
+            String infoEmpleado = "\n• " + nombre + " " + apellido + " (C.I: " + cedula + " | Depto: " + depto + ")";
+            if (salario > sueldoMayor) {
+                sueldoMayor = salario;
+                ganadores.setLength(0);
+                ganadores.append(infoEmpleado);
+            } else if (salario == sueldoMayor) {
+                ganadores.append(infoEmpleado);
+            }
+
+            String recibo = "***** RECIBO DE PAGO SEMANAL *****"
+                    + "\nCédula: " + cedula
+                    + "\nApellido y Nombre: " + apellido + " " + nombre
+                    + "\nDepartamento: " + depto
+                    + "\nHoras Trabajadas: " + horas
+                    + "\nSalario Semanal: " + salario + " Bs.";
+
+            JOptionPane.showMessageDialog(null, recibo, "Detalle del Salario", JOptionPane.INFORMATION_MESSAGE);
+        }
+
+        String reporte = "***** REPORTE DE MAYOR SUELDO *****"
+                + "\nMayor sueldo registrado: " + sueldoMayor + " Bs."
+                + "\nEmpleado(s) con mayor sueldo:" + ganadores;
+
+        JOptionPane.showMessageDialog(null, reporte, "Mayor Sueldo", JOptionPane.INFORMATION_MESSAGE);
+        System.exit(0);
+    }
+
+    private static float calcularSalario(int horas) {
+        if (horas > LIMITE_HORAS) {
+            int extras = horas - LIMITE_HORAS;
+            return (LIMITE_HORAS * PAGO_HORA) + (extras * PAGO_HORA * RECARGO_EXTRA);
+        }
+        return horas * PAGO_HORA;
+    }
+}
